@@ -2,6 +2,8 @@
 
 > A robust prototype ensuring calculation consistency and input validation for agricultural field operations.
 
+![System Interface Preview](assets/interface-preview.png)
+
 ## 🎯 The Problem
 Field technicians were facing data inconsistency issues when calculating product dosages. The previous workflow relied on unprotected spreadsheets that suffered from:
 - **Formula distortion** across different Operating Systems (Windows/macOS/Linux).
